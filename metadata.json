@@ -1,0 +1,7 @@
+{
+  "name": "Sagar Mini Photo Creator",
+  "description": "An AI-powered product shoot studio and smart image creator. Upload your model and product photos, provide creative instructions, and generate stunning, professional-quality images for e-commerce, social media, and more.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
